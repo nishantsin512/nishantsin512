@@ -28,15 +28,15 @@ I'm a passionate MERN Stack Developer, aspiring Data Analyst, and entrepreneur i
 
 My interests lie at the intersection of Technology, Data, and Entrepreneurship.
 
-I started my journey with web development and the MERN stack and am now expanding into Data Analytics while building my own medicine company, MedGrocy.
+I started my journey with web development and the MERN stack and am now expanding into Data Analytics while building a medicine company, MedGrocy in partnership.
 
 I enjoy working on both sides of a product — building the technology and understanding the business behind it.
 
 💊 MedGrocy — My Company
 
-🚀 Founder of MedGrocy
+🚀 Co-Founder of MedGrocy
 
-MedGrocy is my own medicine company and startup.
+MedGrocy is my medicine company and startup in partnership with Ritesh (Founder), Neha (Co-Founder) & Nishant Kumar (Co-Founder) myself.
 
 🌐 medgrocy.com
 
@@ -44,7 +44,7 @@ MedGrocy focuses on the medicine and healthcare sector, while the MedGrocy e-com
 
 🏢 My Role
 
-As the founder, I am involved in:
+As the Co-Founder, I am involved in:
 
 💊 Medicine & Healthcare Business
 
@@ -124,9 +124,9 @@ Git GitHub VS Code Vite Netlify Vercel Railway Firebase
 
 💊 MedGrocy
 
-Founder & Developer
+Co-Founder & Developer
 
-My own medicine company/startup with a dedicated e-commerce platform.
+My medicine company/startup with a dedicated e-commerce platform.
 
 🌐 medgrocy.com
 
