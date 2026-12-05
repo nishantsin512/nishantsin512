@@ -1,6 +1,6 @@
 👋 Hi, I'm Nishant Kumar
 
-💻 MERN Stack Developer | Aspiring Data Analyst | Founder & Entrepreneur
+💻 MERN Stack Developer | Aspiring Data Analyst | Co-Founder & Entrepreneur
 
 I'm a passionate MERN Stack Developer, aspiring Data Analyst, and entrepreneur interested in building technology-driven solutions and real-world businesses.
 
@@ -8,7 +8,7 @@ I'm a passionate MERN Stack Developer, aspiring Data Analyst, and entrepreneur i
 
 📊 Aspiring Data Analyst currently learning Python, SQL, Data Analytics, Data Visualization & Power BI.
 
-💊 Founder of MedGrocy — my own medicine company and startup.
+💊 Co-Founder of MedGrocy — my medicine company and startup.
 
 🛒 Building and developing the MedGrocy e-commerce platform as a digital platform for my company.
 
